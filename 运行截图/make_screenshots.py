@@ -65,4 +65,12 @@ render_console(out_main.rstrip(), os.path.join(SHOT, "fig1_console.png"))
 out_test = run("python test_system.py", os.path.join(BASE, "..", "单元测试"))
 render_console(out_test.rstrip(), os.path.join(SHOT, "fig4_tests.png"),
                title="Windows PowerShell —— python test_system.py（单元测试）", fs=10)
+# 3) 核心代码截图：抽取梯度下降训练循环（score_predictor.py 第 39~90 行）
+code_path = os.path.join(SRC, "score_predictor.py")
+with open(code_path, "r", encoding="utf-8") as f:
+    code_lines = f.read().split("\n")
+snippet = "\n".join(code_lines[38:88])
+render_console(snippet.rstrip(), os.path.join(SHOT, "fig0_code.png"),
+               title="VS Code —— score_predictor.py（梯度下降核心代码）", fs=10)
+
 print("完成")
