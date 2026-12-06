@@ -1,0 +1,9 @@
+# Python 编译缓存
+__pycache__/
+*.py[cod]
+# matplotlib 字体缓存（本地生成，无需提交）
+.mplconfig/
+# 编辑器/系统文件
+.vscode/
+.DS_Store
+Thumbs.db
