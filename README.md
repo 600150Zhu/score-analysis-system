@@ -178,12 +178,12 @@ b   ← b   - lr · 2/m · Σ(p_i - y_i)
 
 本地使用 Git 管理（`git init` → `git add` → `git commit`），按"数据生成 → 核心模块 → 单元测试与文档 → 运行结果"分阶段提交，可用 `git log --oneline` 查看。远程仓库地址（提交时替换为GitHub 仓库真实地址）：
 
-`https://github.com/mediatek/score-analysis-system.git`
+`https://github.com/600150Zhu/score-analysis-system.git`
 
 推送命令：
 
 ```
-git remote add origin https://github.com/mediatek/score-analysis-system.git
+git remote add origin https://github.com/600150Zhu/score-analysis-system.git
 git push -u origin main
 ```
 
